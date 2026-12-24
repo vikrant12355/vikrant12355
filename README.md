@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Vikrant Sharma
 
-<!--
-**vikrant12355/vikrant12355** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML & Full-Stack Developer** · CSE (Data Science) @ Chandigarh University · Mohali, India
 
-Here are some ideas to get you started:
+I build AI and full-stack products: computer-vision pipelines, LLM-powered features, web and mobile apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open to remote paid internships (AI/ML, GenAI, full-stack) and freelance projects.**
+
+## Featured projects
+- **OceanScan AI** — Smart India Hackathon: physics-informed sonar debris detection, YOLOv8, 84.8% mAP@0.5, INT8 edge deployment on Jetson Nano. https://oceanscanai.vercel.app/
+- **Thikana** — Rental marketplace for Chandigarh, Mohali & Kharar: verified flats, PGs, flatmates, true move-in cost, move-in services. (in progress)
+- **Baniya Studio** — Cinematic photography portfolio. https://the-baniya-studio.vercel.app/
+- **Skills Reels** — Short-form learning app with AI summaries. https://skillreels.vercel.app/
+
+## Core skills
+Python · Machine Learning · Computer Vision · Generative AI · Prompt Engineering · React · TypeScript · Flutter · Node.js · PostgreSQL
+
+## Certifications
+Microsoft AI-900 · Microsoft AZ-900 · Prompt Engineering Specialization (Vanderbilt)
+
+## Connect
+- LinkedIn: https://linkedin.com/in/vikrant-sharma-vs130805
+- Portfolio: https://the-baniya-studio.vercel.app/
